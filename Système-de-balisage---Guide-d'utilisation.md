@@ -12,36 +12,46 @@ J'ai donc créé ce guide afin de montrer le fonctionnement de ce système qui e
 
 Pour les données utilisant les champs unilignes. La syntaxe est donc plutôt simple :
 
-`{fr|Exemple de titre}||{en|Sample title}`
+```
+{fr|Exemple de titre}||{en|Sample title}
+```
 
 Certaines exceptions, comme la description du site, utilisent un champ multiligne.  Dans ce cas, la syntaxe est comme ceci :
 
-`{fr|Description du site}
-{en|Site description}`
+```
+{fr|Description du site}
+{en|Site description}
+```
 
 ## Textes longs comportant ou non du BBCode
 
 Cet textes risquant d'utiliser des retours chariot, c'est cette fois-ci un double saut de ligne qui sert de séparateur entre les langues.
 
-`{fr|Ceci est un exemple de description longue}
+```
+{fr|Ceci est un exemple de description longue}
 
-{en|This is a sample long description}`
+{en|This is a sample long description}
+```
 
 ## Cas particulier : Liens sociaux
 
 Situé dans la configuration générale, les liens sociaux se présentent comme une liste de liens, qui portent chacun une information : l'URL du lien, l'URL de l'image et le nom du réseau social qui sera affiché dans l'alternative textuelle de l'image.
 
-`[fr|{http://facebook.com/MaPage|styles/facebook.png|Facebook}
+```
+[fr|{http://facebook.com/MaPage|styles/facebook.png|Facebook}
 {http://twitter.com/MonFil|styles/twitter.png|Twitter}]
 
 [en|{http://facebook.com/MyPage|styles/facebook.png|Facebook}
-{http://twitter.com/MyTimeline|styles/twitter.png|Twitter}]`
+{http://twitter.com/MyTimeline|styles/twitter.png|Twitter}]
+```
 
 ## Cas particulier : Les forums de news
 
 Aussi simple que les textes courts, pour assigner un forum de news à sa langue :
 
-`{fr|100}||{en|101}`
+```
+{fr|100}||{en|101}
+```
 
 Le chiffre étant l'ID du forum.
 
@@ -49,7 +59,8 @@ Le chiffre étant l'ID du forum.
 
 C'est la structure la plus complexe puisqu'il s'agit d'ensemble de plusieurs listes de liens, dont on doit avoir un maximum de souplesse pour organiser et répartir les liens. Le nombre de sauts de ligne consécutifs devient donc d'une importance capitale.  Trois sauts de ligne sépare chaque langue, deux sauts de ligne sépare chaque liste, et un saut de ligne sépare chaque lien.
 
-`[fr]{resources.php|Ressources}
+```
+[fr]{resources.php|Ressources}
 {tutorials.php|Tutoriels}
 {http://github.com|GitHub}
 
@@ -62,7 +73,8 @@ C'est la structure la plus complexe puisqu'il s'agit d'ensemble de plusieurs lis
 {http://github.com|GitHub}
 
 {http://fluxbb.org|FluxBB}
-{http://validator.w3.org|HTML validator}`
+{http://validator.w3.org|HTML validator}
+```
 
 Ce qui donne au final pour chacun deux listes de liens, l'une avec deux liens et l'autre avec deux liens.
 
