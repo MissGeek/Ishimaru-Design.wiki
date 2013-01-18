@@ -25,7 +25,7 @@ Certaines exceptions, comme la description du site, utilisent un champ multilign
 
 ## Textes longs comportant ou non du BBCode
 
-Cet textes risquant d'utiliser des retours chariot, c'est cette fois-ci un double saut de ligne qui sert de séparateur entre les langues.
+Ces textes risquant d'utiliser des retours chariot, c'est cette fois-ci un double saut de ligne qui sert de séparateur entre les langues.
 
 ```
 {fr|Ceci est un exemple de description longue}
