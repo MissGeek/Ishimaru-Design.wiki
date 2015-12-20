@@ -76,7 +76,7 @@ C'est la structure la plus complexe puisqu'il s'agit d'ensemble de plusieurs lis
 {http://validator.w3.org|HTML validator}
 ```
 
-Ce qui donne au final pour chacun deux listes de liens, l'une avec deux liens et l'autre avec deux liens.
+Ce qui donne au final pour chacun deux listes de liens, l'une avec trois liens et l'autre avec deux liens.
 
 # Conclusion
 
